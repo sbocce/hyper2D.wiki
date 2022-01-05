@@ -10,6 +10,7 @@ Simple structure, simple grids, simple code, quick learning!
 * Are you a **newcomer to the finite-volume method** and want to learn it?
 * Do you want to run some good-looking fluid dynamic simulations?
 * Or, are you a researcher implementing **your own set of hyperbolic PDEs**?
+* !! NVIDIA GPUs supported !!
 
 Then Hyper2D may be the code for you. 
 Check out some simulations!
