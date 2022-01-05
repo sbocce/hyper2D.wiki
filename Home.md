@@ -37,8 +37,10 @@ In order to keep the software as simple as possible, we provide different implem
   These are mostly aimed at familiarizing with the code and employ simple first order numerical schemes (directories "PDE1D_Octave" and "src_hyper1D_simple").
   A more advanced program showing higher order formulations in time and space is given in the sub-directory "src_hyper1D".
 
-2. The **hyper2D_single_core** gives a number of possibilities:
- * ciao
- * ciao
+2. The **hyper2D_single_core** directory contains a number of possibilities:
+ * "hyper2D_basic" contains the simplest implementation and mostly extends hyper1D to two dimensions; Higher order (in space and time)
+    methods are also given into sub-directories.
+ * "hyper2D_flatplate" shows how to introduce solid boundaries into the domain.
+* ""
 
 ### Structure of the code
