@@ -42,6 +42,12 @@ In order to keep the software as simple as possible, we provide different implem
  * "hyper2D_basic" contains the simplest implementation and mostly extends hyper1D to two dimensions; Higher order (in space and time)
     methods are also given into sub-directories.
  * "hyper2D_flatplate" shows how to introduce solid boundaries into the domain.
-* ""
+ * "hyper2D_hypersonic" is aimed at 
 
-### Structure of the code
+### Implementing different PDEs
+
+Hyper2D comes with some hyperbolic PDEs already implemented.
+Mostly, you will find the shallow water equations and various flavours of the compressible Euler equations (classical, 
+relativistic and axisymmetric).
+Implementing new (scalar or systems of) PDEs is just a matter of copying an existing "pde" file and modifying it.
+
