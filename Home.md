@@ -43,7 +43,15 @@ In order to keep the software as simple as possible, we provide different implem
  * "hyper2D_basic" contains the simplest implementation and mostly extends hyper1D to two dimensions; Higher order (in space and time)
     methods are also given into sub-directories.
  * "hyper2D_flatplate" shows how to introduce solid boundaries into the domain.
- * "hyper2D_hypersonic" is aimed at 
+ * "hyper2D_hypersonic" is aimed at solving the compressible Euler equations of gas dynamics including non-perfect gas thermodynamics 
+    (including a two-temperature roto-translational/vibrational model).
+ * "hyper2D_kinetic" solves the 1D1V Boltzmann/Vlasov kinetic equation in phase space. One axis represents physical space, and the other 
+    axis represents the particle velocity.
+
+3. The **hyper2D_CUDA** directory gives a CUDA Fortran implementation. This usually gives some pretty large speed-up 
+   (depending on your hardware of course).
+   In the directory, you will find a basic implementation as well as a mode sophisticated one, including 3rd-order time integration
+   with a low-storage TVD Runge-Kutta method and higher order space integration with either MUSCL or WENO methods (up to 5th-order).
 
 ### Implementing your own PDEs
 
