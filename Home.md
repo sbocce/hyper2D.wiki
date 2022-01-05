@@ -31,8 +31,14 @@ Hyper2D is released under the BSD-3-clause license.
 
 ### Capabilities
 
-In order to keep the software as simple as possible, we provide different implementations of the solver:
+In order to keep the software as simple as possible, we provide different implementations of the solver, that you can find in different directories:
 
-* 1D, to familiarize with the code, written in Octave/MATLAB and in Fortran. These versions include simple first order numerical schemes (directories "PDE1D_Octave" and "src_hyper1D_simple"), but also a more advanced program showing higher order formulations in time and space ("src_hyper1D").
+1. The **hyper1D** directory contains 1D solvers, written in Octave/MATLAB and in Fortran. 
+  These are mostly aimed at familiarizing with the code and employ simple first order numerical schemes (directories "PDE1D_Octave" and "src_hyper1D_simple").
+  A more advanced program showing higher order formulations in time and space is given in the sub-directory "src_hyper1D".
+
+2. The **hyper2D_single_core** gives a number of possibilities:
+> * ciao
+> * ciao
 
 ### Structure of the code
