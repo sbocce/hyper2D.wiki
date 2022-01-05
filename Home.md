@@ -2,7 +2,9 @@
 
 ##### Table of Contents  
 [What is Hyper2D?](#what-is)  
+
 [Citing Hyper2D](#citing)
+
 [License](#licensing)
 
 <a name="what-is"/>
