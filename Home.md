@@ -44,10 +44,16 @@ In order to keep the software as simple as possible, we provide different implem
  * "hyper2D_flatplate" shows how to introduce solid boundaries into the domain.
  * "hyper2D_hypersonic" is aimed at 
 
-### Implementing different PDEs
+### Implementing your own PDEs
 
 Hyper2D comes with some hyperbolic PDEs already implemented.
 Mostly, you will find the shallow water equations and various flavours of the compressible Euler equations (classical, 
 relativistic and axisymmetric).
 Implementing new (scalar or systems of) PDEs is just a matter of copying an existing "pde" file and modifying it.
 
+Basically, you will need to specify the number of equations (e.g. 1 for a scalar equation) the flux functions, how to convert
+conserved variables to primitive variables (and vice-versa), and the expression for source terms (often equal to zero).
+
+### Output
+
+The output will be in VTK file format for hyper2D and hyper2D_CUDA, and will be a simple dat file for the 1D implementations.
