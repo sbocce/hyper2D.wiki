@@ -38,7 +38,7 @@ In order to keep the software as simple as possible, we provide different implem
   A more advanced program showing higher order formulations in time and space is given in the sub-directory "src_hyper1D".
 
 2. The **hyper2D_single_core** gives a number of possibilities:
-> * ciao
-> * ciao
+ * ciao
+ * ciao
 
 ### Structure of the code
