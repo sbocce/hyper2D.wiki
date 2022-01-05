@@ -3,8 +3,9 @@ Hyper2D is a minimalistic finite-volume solver for hyperbolic equations and hype
 
 By **minimalistic**, we mean that Hyper2D is **simple**. 
 As simple as we could make it. And you will like it.
+Mostly (but not only) Cartesian grids.
 No object-oriented programming, no latest programming language functionalities, just good old Fortran 2003.
-Simple structure, simple code, quick learning!
+Simple structure, simple grids, simple code, quick learning!
 
 * Are you a **newcomer to the finite-volume method** and want to learn it?
 * Do you want to run some good-looking fluid dynamic simulations?
