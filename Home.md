@@ -1,5 +1,8 @@
 ### Welcome to the Hyper2D wiki!
 
+Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypersonic flows.
+![Image: simulations with hyper2D](imgs/hyper2d_images.png)
+
 ##### Table of Contents  
 [What is Hyper2D?](#what-is)  
 
