@@ -2,8 +2,11 @@
 
 ##### Table of Contents  
 [What is Hyper2D?](#what-is)  
+[Citing Hyper2D](#citing)
+[License](#licensing)
 
 <a name="what-is"/>
+
 ### What is Hyper2D?
 Hyper2D is a minimalistic finite-volume solver for hyperbolic equations and hypersonic flows.
 
@@ -23,6 +26,9 @@ Check out some simulations!
 
 ![Image: simulations with hyper2D](imgs/hyper2d_images.png)
 
+
+<a name="citing"/>
+
 ### Citing Hyper2D in your work
 
 If you publish results obtained with Hyper2D, please cite:
@@ -32,6 +38,8 @@ If you publish results obtained with Hyper2D, please cite:
 [SUBMITTED] Boccelli S., McDonald J. G., Magin T. E., _Hyper2D: a minimalistic finite-volume solver for hyperbolic equations and hypersonic flows_, SoftwareX.
 
 ---
+
+<a name="licensing"/>
 
 ### Licensing
 
