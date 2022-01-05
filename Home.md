@@ -1,6 +1,7 @@
 ### Welcome to the Hyper2D wiki!
 
 Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypersonic flows.
+
 ![Image: simulations with hyper2D](imgs/hyper2d_images.png)
 
 ##### Table of Contents  
@@ -33,10 +34,6 @@ Single core **OR** GPU parallelization with CUDA Fortran.
 * Or, are you a researcher implementing **your own set of hyperbolic PDEs**?
 
 Then Hyper2D may be the code for you. 
-Check out some simulations!
-
-![Image: simulations with hyper2D](imgs/hyper2d_images.png)
-
 
 <a name="citing"/>
 
