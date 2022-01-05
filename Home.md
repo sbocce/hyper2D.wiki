@@ -6,11 +6,11 @@ As simple as we could make it. And you will like it.
 Mostly (but not only) Cartesian grids.
 No object-oriented programming, no latest programming language functionalities, just good old Fortran 2003.
 Simple structure, simple grids, simple code, quick learning!
+Single core **OR** GPU parallelization with CUDA Fortran.
 
 * Are you a **newcomer to the finite-volume method** and want to learn it?
 * Do you want to run some good-looking fluid dynamic simulations?
 * Or, are you a researcher implementing **your own set of hyperbolic PDEs**?
-* !! NVIDIA GPUs supported !!
 
 Then Hyper2D may be the code for you. 
 Check out some simulations!
