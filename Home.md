@@ -7,6 +7,12 @@
 
 [License](#licensing)
 
+[Capabilities](#capabilities)
+
+[Implementing your PDEs](#implementing-pdes)
+
+[Output](#output)
+
 <a name="what-is"/>
 
 ### What is Hyper2D?
@@ -47,6 +53,8 @@ If you publish results obtained with Hyper2D, please cite:
 
 Hyper2D is released under the BSD-3-clause license.
 
+<a name="capabilities"/>
+
 ### Capabilities
 
 In order to keep the software as simple as possible, we provide different implementations of the solver, that you can find in different directories:
@@ -69,6 +77,8 @@ In order to keep the software as simple as possible, we provide different implem
    In the directory, you will find a basic implementation as well as a mode sophisticated one, including 3rd-order time integration
    with a low-storage TVD Runge-Kutta method and higher order space integration with either MUSCL or WENO methods (up to 5th-order).
 
+<a name="implementing-pdes"/>
+
 ### Implementing your own PDEs
 
 Hyper2D comes with some hyperbolic PDEs already implemented.
@@ -78,6 +88,8 @@ Implementing new (scalar or systems of) PDEs is just a matter of copying an exis
 
 Basically, you will need to specify the number of equations (e.g. 1 for a scalar equation) the flux functions, how to convert
 conserved variables to primitive variables (and vice-versa), and the expression for source terms (often equal to zero).
+
+<a name="output"/>
 
 ### Output
 
