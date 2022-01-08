@@ -1,4 +1,4 @@
-## Implementing your own PDEs
+### Implementing your own PDEs
 
 If you want to implement your own PDEs, **the simplest thing is picking an existing pde.f03 file and modify it according to your needs.**
 This page discusses the implementation of the Euler equations for gas dynamics, since they are so common.
@@ -6,7 +6,12 @@ The equations compose a system of 4 PDEs for the density, x-momentum, y-momentum
 
 <img src="imgs/euler_eqs.svg">
 
-First of all, the pde.f03 file is a module.
+The terms appeared derived wrt to time are here referred as the "conserved solution" U, and the x and y fluxes are Fx and Fy.
+In the whole domain, U has size U(4, Nx, Ny).
+For instance, U(1,i,j) is the density for the cell (i,j), U(2,i,j) is the ux velocity in cell (i,j) etc.
+In the pde.f03 module, we mostly have functions that take as an input the solution **in a single cell**, or U_ij.
+
+Now, the pde.f03 file is a module.
 You will need to load the "global_module" module, that contains a bunch of variables such as the number of elements along x and y, the domain size etc.
 Then, you can declare some variables that will be seen in the whole module.
 Hyper2D requires that you specify the number of equations to be solved (in our case, 4 equations).
