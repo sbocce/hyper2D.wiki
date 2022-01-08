@@ -14,6 +14,8 @@ The second and third indices identify the cell on the 2D domain.
 
 ![Figure: solution matrix](imgs/scheme_grid.png)
 
+<img src="imgs/scheme_grid.png" width=50%>
+
 Boundary conditions are imposed in Hyper2D by using some layers of ghost cells for each side.
 Employing more layers of ghost cells allows to obtain a high order space discretization at the boundaries.
 In the figure, we show a Cartesian grid with two layers of ghost cells. 
