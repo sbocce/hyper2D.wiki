@@ -3,7 +3,7 @@
 This page discusses numerical integration.
 We want to solve a scalar equation (or a set of PDEs) in the form:
 
-<img src="imgs/eq_PDE_vector_form.svg" width="48">
+<img src="imgs/eq_PDE_vector_form.svg" width="1000">
 
 Where U is the vector of state variables, and Fx, Fy are the space (convective) fluxes.
 In the finite-volume framework, we actually use the **integral form** of such equation, and denote by 
