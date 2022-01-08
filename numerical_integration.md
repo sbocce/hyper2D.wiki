@@ -3,7 +3,7 @@
 This page discusses numerical integration.
 We want to solve a scalar equation (or a set of PDEs) in the form:
 
-<img src="imgs/eq_PDE_vector_form.svg" width="300">
+<img src="imgs/eq_PDE_vector_form.svg" width="250">
 
 Where U is the vector of state variables, and Fx, Fy are the space (convective) fluxes.
 In the finite-volume framework, we actually use the **integral form** of such equation, and denote by 
@@ -23,7 +23,7 @@ First of all, we have one single index "i".
 In the equation, Ai is the cell area.
 One needs to sum over all cell interfaces, compute the normal flux, multiply it by the interface length Lk and sum all these contributions.
 
-![PDE](imgs/eq_discretized_unstructured.svg)
+<img src="imgs/eq_discretized_unstructured.svg" width="600">
 
 Other time integration methods are possible.
 Among the Hyper2D implementations, you may also find a midpoint Euler method, some point-implicit schemes and some Runge-Kutta 3 schemes.
