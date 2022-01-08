@@ -4,6 +4,8 @@ If you want to implement your own PDEs, **the simplest thing is picking an exist
 This page discusses the implementation of the Euler equations for gas dynamics, since they are so common.
 The equations compose a system of 4 PDEs for the density, x-momentum, y-momentum and the total energy:
 
+$\frac{\partial}{\partial} t$
+
 
 
 First of all, the pde.f03 file is a module.
@@ -26,7 +28,7 @@ module pde
   ! Specify info about the system
   integer, parameter :: Neq = 4 ! Number of equations
   
-  character(len=20), dimension(Neq) :: prim_names = (/'rho','UUx','UUy','TTT'/)
+  character(len=20), dimension(Neq) :: prim_names = (/'rho','UUx','UUy','PPP'/)
 
   real,    parameter :: gam = 1.66667  ! Adiabatic constant 
 
