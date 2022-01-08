@@ -16,7 +16,7 @@ Hyper2D mostly implements the HLL or the Rusanov methods.
 The time derivative can be discretized in different ways.
 In case of the explicit Forward Euler method, and for a Cartesian grid, the solution at time step "n+1" is obtained as follows:
 
-<img src="imgs/eq_discretized_Cartesian.svg" width="600">
+<img src="imgs/eq_discretized_Cartesian.svg" width="700">
 
 For an unstructured grid, the expression is slightly different.
 First of all, we have one single index "i".
