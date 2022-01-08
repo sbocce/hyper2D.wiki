@@ -4,9 +4,7 @@ If you want to implement your own PDEs, **the simplest thing is picking an exist
 This page discusses the implementation of the Euler equations for gas dynamics, since they are so common.
 The equations compose a system of 4 PDEs for the density, x-momentum, y-momentum and the total energy:
 
-$\frac{\partial}{\partial} t$
-
-
+[Alt: Euler eqs](./imgs/euler_eqs.svg)
 
 First of all, the pde.f03 file is a module.
 You will need to load the "global_module" module, that contains a bunch of variables such as the number of elements along x and y, the domain size etc.
