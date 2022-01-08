@@ -27,3 +27,7 @@ One needs to sum over all cell interfaces, compute the normal flux, multiply it 
 
 Other time integration methods are possible.
 Among the Hyper2D implementations, you may also find a midpoint Euler method, some point-implicit schemes and some Runge-Kutta 3 schemes.
+
+Notice that, when you are computing the solution at the next time step, it is important that you do not overwrite the solution at the present timestep, **until you have finished your step**. 
+Otherwise, you may mess up the fluxes computation. 
+In Hyper2D, we mostly employ a temporary matrix U_new, and the solution is saved back into the matrix U at the end of the time step.
