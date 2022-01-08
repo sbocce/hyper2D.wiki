@@ -47,7 +47,7 @@ If you publish results obtained with Hyper2D, please cite:
 
 ---
 
-[SUBMITTED] Boccelli S., McDonald J. G., Magin T. E., _Hyper2D: a minimalistic finite-volume solver for hyperbolic equations and hypersonic flows_, SoftwareX.
+[WORK IN PROGRESS] Boccelli S., McDonald J. G., Magin T. E., _Hyper2D: a minimalistic finite-volume solver for hyperbolic equations and hypersonic flows_, ........ WORK IN PROGRESS
 
 ---
 
