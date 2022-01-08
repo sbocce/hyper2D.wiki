@@ -12,7 +12,7 @@ For the 2D Euler equations we have the density, momentum along x and y and energ
 Neq = 4.
 The second and third indices identify the cell on the 2D domain.
 
-![Figure: solution matrix](imgs/scheme_grid.svg)
+![Figure: solution matrix](imgs/scheme_grid.png)
 
 Boundary conditions are imposed in Hyper2D by using some layers of ghost cells for each side.
 Employing more layers of ghost cells allows to obtain a high order space discretization at the boundaries.
