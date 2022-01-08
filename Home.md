@@ -93,7 +93,7 @@ To extract the solution in the single cell "i,j", you call: U_cell = U(:,i,j).
 In the unstructured implementation, a single index "i" is used for the cells, and the solution is a 2D matrix U(Neq,i).
 
 More details are given in this page: 
-[Grid and discretized solution](aaaa)
+[Grid and discretized solution](grid_discretized_solution)
 
 
 <a name="structure-code" />
