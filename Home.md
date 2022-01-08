@@ -13,6 +13,10 @@ Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypers
 
 [Capabilities](#capabilities)
 
+[Grid and discretized solution](#discretized-solution)
+
+[Structure of the code](#structure-code)
+
 [Implementing your PDEs](#implementing-pdes)
 
 [Output](#output)
@@ -76,6 +80,36 @@ In order to keep the software as simple as possible, we provide different implem
    (depending on your hardware of course).
    In the directory, you will find a basic implementation as well as a mode sophisticated one, including 3rd-order time integration
    with a low-storage TVD Runge-Kutta method and higher order space integration with either MUSCL or WENO methods (up to 5th-order).
+
+<a name="discretized-solution"/>
+
+### Grid and discretized solution
+
+As mentioned, Hyper2D supports mostly Cartesian grids, but also has some unstructured implementations.
+CHECK OUT THIS PAGEEEEE
+
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+
+<a name="structure-code" />
+
+### Structure of the code
+
+
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+WORK IN PROGRESSSSSS
+
+
 
 <a name="implementing-pdes"/>
 
