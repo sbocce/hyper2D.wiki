@@ -5,6 +5,7 @@ This page discusses the implementation of the Euler equations for gas dynamics, 
 The equations compose a system of 4 PDEs for the density, x-momentum, y-momentum and the total energy:
 
 [Alt: Euler eqs](./imgs/euler_eqs.svg)
+<img src="imgs/euler_eqs.svg">
 
 First of all, the pde.f03 file is a module.
 You will need to load the "global_module" module, that contains a bunch of variables such as the number of elements along x and y, the domain size etc.
