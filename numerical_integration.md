@@ -3,7 +3,7 @@
 This page discusses numerical integration.
 We want to solve a scalar equation (or a set of PDEs) in the form:
 
-<img src="imgs/eq_PDE_vector_form.svg" width="1000">
+<img src="imgs/eq_PDE_vector_form.svg" width="300">
 
 Where U is the vector of state variables, and Fx, Fy are the space (convective) fluxes.
 In the finite-volume framework, we actually use the **integral form** of such equation, and denote by 
@@ -16,7 +16,7 @@ Hyper2D mostly implements the HLL or the Rusanov methods.
 The time derivative can be discretized in different ways.
 In case of the explicit Forward Euler method, and for a Cartesian grid, the solution at time step "n+1" is obtained as follows:
 
-![PDE](imgs/eq_discretized_Cartesian.svg)
+<img src="imgs/eq_discretized_Cartesian.svg" width="600">
 
 For an unstructured grid, the expression is slightly different.
 First of all, we have one single index "i".
