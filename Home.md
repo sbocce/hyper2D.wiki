@@ -1,4 +1,4 @@
-### Welcome to the Hyper2D wiki!
+## Welcome to the Hyper2D wiki!
 
 Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypersonic flows.
 
@@ -86,15 +86,15 @@ In order to keep the software as simple as possible, we provide different implem
 ### Grid and discretized solution
 
 As mentioned, Hyper2D supports mostly Cartesian grids, but also has some unstructured implementations.
-CHECK OUT THIS PAGEEEEE
+For the Cartesian implementations, the solution is a 3D matrix U(Neq,i,j), where Neq is the number of equations
+of your system of PDEs, and i,j are the indices identifying the cell.
+To extract the solution in the single cell "i,j", you call: U_cell = U(:,i,j).
 
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
+In the unstructured implementation, a single index "i" is used for the cells, and the solution is a 2D matrix U(Neq,i).
+
+More details are given in this page: 
+[Grid and discretized solution](aaaa)
+
 
 <a name="structure-code" />
 
