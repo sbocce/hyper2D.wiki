@@ -100,15 +100,7 @@ More details are given in this page:
 
 ### Structure of the code
 
-
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
-WORK IN PROGRESSSSSS
-
+In this page, you can find more info about the [structure of the code](structure_of_the_code).
 
 
 <a name="implementing-pdes"/>
