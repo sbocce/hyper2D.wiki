@@ -89,7 +89,7 @@ Implementing new (scalar or systems of) PDEs is just a matter of copying an exis
 Basically, you will need to specify the number of equations (e.g. 1 for a scalar equation) the flux functions, how to convert
 conserved variables to primitive variables (and vice-versa), and the expression for source terms (often equal to zero).
 
-[Implementing your own PDEs](implement_pde)
+For a more indepth guide, see: [Implementing your own PDEs](implement_pde)
 
 <a name="output"/>
 
