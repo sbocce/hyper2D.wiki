@@ -12,12 +12,14 @@ For the 2D Euler equations we have the density, momentum along x and y and energ
 Neq = 4.
 The second and third indices identify the cell on the 2D domain.
 
+![Figure: solution matrix](imgs/scheme_grid.pdf)
+
 Boundary conditions are imposed in Hyper2D by using some layers of ghost cells for each side.
 Employing more layers of ghost cells allows to obtain a high order space discretization at the boundaries.
 In the figure, we show a Cartesian grid with two layers of ghost cells. 
 The cells at the very corners are simply inactive.
 
-**IMAGE HERE**
+![Figure: grid](imgs/grid_2D.pdf)
 
 ### Unstructured grid of quads
 
