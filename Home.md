@@ -117,6 +117,16 @@ conserved variables to primitive variables (and vice-versa), and the expression 
 
 For a more indepth guide, see: [Implementing your own PDEs](implement_pde)
 
+
+<a name="numerical-integration"/>
+
+### Numerical integration
+
+Hyper2D implements some different numerical integration schemes.
+Most time integrators are explicit in time
+
+
+
 <a name="output"/>
 
 ### Output
