@@ -25,7 +25,7 @@ Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypers
 
 ---
 
-[See it in action! <img src="imgs/youtube.png" width=50>
+[**See it in action!** <img src="imgs/youtube.png" width=30>
 ](https://www.youtube.com/playlist?list=PLvuz0FjvA5qmbUceqEb1v0DBxgyt7Fl6u)
 
 ---
