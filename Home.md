@@ -23,7 +23,7 @@ Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypers
 
 - [Numerical integration](numerical_integration)
 
-[See it in action! <img src="imgs/youtube.jpeg" width=100>
+[See it in action! <img src="imgs/youtube.png" width=70>
 ](https://www.youtube.com/playlist?list=PLvuz0FjvA5qmbUceqEb1v0DBxgyt7Fl6u)
 
 <a name="what-is"/>
