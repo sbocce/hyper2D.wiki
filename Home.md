@@ -15,13 +15,13 @@ Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypers
 
 #### Other pages
 
-[Grid and discretized solution](grid_discretized_solution)
+- [Grid and discretized solution](grid_discretized_solution)
 
-[structure of the code](structure_of_the_code)
+- [Structure of the code](structure_of_the_code)
 
-[Implementing your own PDEs](implement_pde)
+- [Implementing your own PDEs](implement_pde)
 
-[Numerical integration](numerical_integration)
+- [Numerical integration](numerical_integration)
 
 <a name="what-is"/>
 
