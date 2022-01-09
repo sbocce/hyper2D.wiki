@@ -13,13 +13,15 @@ Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypers
 
 [Capabilities](#capabilities)
 
-[Grid and discretized solution](#discretized-solution)
+#### Other pages
 
-[Structure of the code](#structure-code)
+[Grid and discretized solution](grid_discretized_solution)
 
-[Implementing your PDEs](#implementing-pdes)
+[structure of the code](structure_of_the_code)
 
-[Output](#output)
+[Implementing your own PDEs](implement_pde)
+
+[Numerical integration](numerical_integration)
 
 <a name="what-is"/>
 
@@ -80,54 +82,6 @@ In order to keep the software as simple as possible, we provide different implem
    (depending on your hardware of course).
    In the directory, you will find a basic implementation as well as a mode sophisticated one, including 3rd-order time integration
    with a low-storage TVD Runge-Kutta method and higher order space integration with either MUSCL or WENO methods (up to 5th-order).
-
-<a name="discretized-solution"/>
-
-### Grid and discretized solution
-
-As mentioned, Hyper2D supports mostly Cartesian grids, but also has some unstructured implementations.
-For the Cartesian implementations, the solution is a 3D matrix U(Neq,i,j), where Neq is the number of equations
-of your system of PDEs, and i,j are the indices identifying the cell.
-To extract the solution in the single cell "i,j", you call: U_cell = U(:,i,j).
-
-In the unstructured implementation, a single index "i" is used for the cells, and the solution is a 2D matrix U(Neq,i).
-
-More details are given in this page: 
-[Grid and discretized solution](grid_discretized_solution)
-
-
-<a name="structure-code" />
-
-### Structure of the code
-
-In this page, you can find more info about the [structure of the code](structure_of_the_code).
-
-
-<a name="implementing-pdes"/>
-
-### Implementing your own PDEs
-
-Hyper2D comes with some hyperbolic PDEs already implemented.
-Mostly, you will find the shallow water equations and various flavours of the compressible Euler equations (classical, 
-relativistic and axisymmetric).
-Implementing new (scalar or systems of) PDEs is just a matter of copying an existing "pde" file and modifying it.
-
-Basically, you will need to specify the number of equations (e.g. 1 for a scalar equation) the flux functions, how to convert
-conserved variables to primitive variables (and vice-versa), and the expression for source terms (often equal to zero).
-
-For a more indepth guide, see: [Implementing your own PDEs](implement_pde)
-
-
-<a name="numerical-integration"/>
-
-### Numerical integration
-
-Hyper2D implements some different numerical integration schemes.
-Most time integrators are explicit in time
-
-
-
-<a name="output"/>
 
 ### Output
 
