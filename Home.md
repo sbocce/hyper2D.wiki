@@ -4,7 +4,7 @@ Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypers
 
 ![Image: simulations with hyper2D](imgs/hyper2d_images.png)
 
-### Table of Contents  
+### In this page:
 [What is Hyper2D?](#what-is)  
 
 [Citing Hyper2D](#citing)
@@ -13,7 +13,7 @@ Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypers
 
 [Capabilities](#capabilities)
 
-#### Other pages
+### Other pages
 
 - [Grid and discretized solution](grid_discretized_solution)
 
