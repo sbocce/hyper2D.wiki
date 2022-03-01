@@ -95,6 +95,18 @@ In order to keep the software as simple as possible, we provide different implem
 The output will be in VTK file format for hyper2D and hyper2D_CUDA, and will be a simple dat file for the 1D implementations.
 
 ### Software requirements
+Hyper2D was tested on GNU/Linux. The software requirements depend on the specific Hyper2D
+implementation to be used:
+
+1. **hyper1D** directory:
+ * PDE1D_Octave -> runs under Octave and/or MATLAB (with little or no modifications)
+ * src_hyper1D and src_hyper1D_simple -> Fortran versions, require gfortran and make.
+
+2. **hyper2D_single_core** directory: Fortran versions, require gfortran and make
+
+3. **hyper2D_CUDA** directory: requires a GPU. Software requirements: make and some CUDA implementation
+  (tested working with the NVidia HPC SDK v22, that include the nvfortran compiler;
+  other CUDA compilers may work, but may require to modify the parameters in the Makefile).
 
 ### Compiling and running
 
@@ -104,4 +116,21 @@ Type:
 
     $ make
 
-This will create the executable hyper2D.exe
+This will create the executable "hyper2D.exe".
+Hyper2D will print its output in a local "dumps" directory. 
+Make sure that it exists:
+
+    $ mkdir -p dumps
+
+You are now ready to run the program:
+
+    $ ./hyper2D.exe
+
+After applying modifications to the program, such as changing the simulated conditions,
+you need to compile again.
+Suggestion:
+the following command allows to clean the "dumps" directory, removing the output
+of previous simulations; then compile the sources and run hyper2D:
+
+    $ make cleanoutput && make && ./hyper2D.exe
+
