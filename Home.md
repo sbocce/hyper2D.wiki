@@ -19,6 +19,8 @@ Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypers
 
 [Compiling and running](#compiling-running)
 
+[Contributing](#contributing)
+
 ### Other pages
 
 - [Grid and discretized solution](grid_discretized_solution)
@@ -147,3 +149,14 @@ of previous simulations; then compile the sources and run hyper2D:
     $ make cleanoutput && make && ./hyper2D.exe
 
 For more information, check the README files.
+
+<a name="contributing">
+
+### Contributing and reporting bugs
+
+Hyper2D is open-source. Contributions and bug reports are welcome. Issues/bug reports can be opened at https://github.com/sbocce/hyper2D/issues.
+A few suggestions for future developments include:
+- Implementing viscous fluid equations and other PDEs;
+- 3D implementations;
+- Coupling hyper2D with thermochemical libraries;
+- Coupling hyper2D with numerical integration libraries.
