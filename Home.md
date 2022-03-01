@@ -93,3 +93,15 @@ In order to keep the software as simple as possible, we provide different implem
 ### Output
 
 The output will be in VTK file format for hyper2D and hyper2D_CUDA, and will be a simple dat file for the 1D implementations.
+
+### Software requirements
+
+### Compiling and running
+
+First, you need to identify the Hyper2D implementation that you are interested in.
+In the respective directory, you will find a Makefile. 
+Type:
+
+    $ make
+
+This will create the executable hyper2D.exe
