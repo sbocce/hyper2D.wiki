@@ -124,6 +124,10 @@ implementation to be used:
 
 ### Compiling and running
 
+You can download this repository with:
+
+    $ git clone github.com/sbocce/hyper2D
+
 First, you need to identify the Hyper2D implementation that you are interested in.
 In the respective directory, you will find a Makefile. 
 Type:
