@@ -157,6 +157,6 @@ For more information, check the README files.
 Hyper2D is open-source. Contributions and bug reports are welcome. Issues/bug reports can be opened at https://github.com/sbocce/hyper2D/issues.
 A few suggestions for future developments include:
 - Implementing viscous fluid equations and other PDEs;
-- 3D implementations;
+- Creating hyper3D?;
 - Coupling hyper2D with thermochemical libraries;
 - Coupling hyper2D with numerical integration libraries.
