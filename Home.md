@@ -13,6 +13,12 @@ Hyper2D, a minimalistic finite-volume solver for hyperbolic equations and hypers
 
 [Capabilities](#capabilities)
 
+[Output](#output)
+
+[Software requirements](#requirements)
+
+[Compiling and running](#compiling-running)
+
 ### Other pages
 
 - [Grid and discretized solution](grid_discretized_solution)
@@ -90,10 +96,12 @@ In order to keep the software as simple as possible, we provide different implem
    In the directory, you will find a basic implementation as well as a mode sophisticated one, including 3rd-order time integration
    with a low-storage TVD Runge-Kutta method and higher order space integration with either MUSCL or WENO methods (up to 5th-order).
 
+<a name="output">
 ### Output
 
 The output will be in VTK file format for hyper2D and hyper2D_CUDA, and will be a simple dat file for the 1D implementations.
 
+<a name="requirements">
 ### Software requirements
 Hyper2D was tested on GNU/Linux. The software requirements depend on the specific Hyper2D
 implementation to be used:
@@ -108,6 +116,7 @@ implementation to be used:
   (tested working with the NVidia HPC SDK v22, that include the nvfortran compiler;
   other CUDA compilers may work, but may require to modify the parameters in the Makefile).
 
+<a name="compiling-running">
 ### Compiling and running
 
 First, you need to identify the Hyper2D implementation that you are interested in.
@@ -134,3 +143,4 @@ of previous simulations; then compile the sources and run hyper2D:
 
     $ make cleanoutput && make && ./hyper2D.exe
 
+For more information, check the README files.
