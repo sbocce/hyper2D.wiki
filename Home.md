@@ -60,13 +60,12 @@ Then Hyper2D may be the code for you.
 
 ### Citing Hyper2D in your work
 
-If you publish results obtained with Hyper2D, please cite:
+Hyper2D comes for free. 
+We don't have a specific journal publication for it, however, if you use Hyper2D in your research, 
+you could cite the following publication, where we use Hyper2D to solve the Euler equations and some other
+hyperbolic PDEs:
 
----
-
-[WORK IN PROGRESS] Boccelli S., McDonald J. G., Magin T. E., _Hyper2D: a minimalistic finite-volume solver for hyperbolic equations and hypersonic flows_, ........ WORK IN PROGRESS
-
----
+S. Boccelli, J. G. McDonald, T. E. Magin, _14-moment maximum-entropy modelling of collisionless ions for Hall thruster discharges_, http://arxiv.org/abs/2202.04159
 
 <a name="licensing"/>
 
